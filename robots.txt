@@ -1,0 +1,3 @@
+User-agent: *
+# 양식 PDF(회사 직인 포함)는 검색에 내보내지 않음. /forms/ 화면 자체는 noindex 메타로 막음
+Disallow: /forms/*.pdf$
