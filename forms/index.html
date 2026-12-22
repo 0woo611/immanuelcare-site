@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light only">
+<title>양식 받기 | 임마누엘 간병케어</title>
+<meta name="description" content="임마누엘 간병케어 - 간병인 중개계약서, 간병근무일지 빈 양식 받기.">
+<link rel="stylesheet" href="/style.css">
+<style>
+  :root{--navy:#12355B}
+  .forms{max-width:520px;margin-inline:auto;padding:44px 0 60px;text-align:center;word-break:keep-all}
+  .forms h1{font-size:clamp(25px,7vw,34px);color:var(--navy)}
+  .forms .lead{margin-top:16px;font-size:18px}
+  .forms .btns{margin-top:30px;display:grid;gap:14px}
+  .forms .btn{display:flex;align-items:center;justify-content:center;min-height:64px;padding:14px 16px;
+    background:var(--navy);color:#fff;border-radius:14px;font-size:19px;font-weight:700}
+  .forms .help{margin-top:26px;font-size:16px;color:var(--ink-soft)}
+</style>
+</head>
+<body>
+
+<header class="hd"><div class="wrap hd-in">
+  <a class="brand" href="/index.html"><img src="/img/logo-mark.png" alt="임마누엘 간병케어 로고">임마누엘 간병케어</a>
+  <button class="mbtn" id="mbtn" aria-expanded="false" aria-controls="nav">메뉴</button>
+  <nav class="nav" id="nav"><ul><li><a href="/index.html">홈</a></li><li><a href="/about.html">회사소개</a></li><li><a href="/process.html">서류 발급 및 진행과정</a></li><li><a href="/faq.html">자주묻는질문</a></li><li><a href="/notice.html">공지사항</a></li><li><a href="/board.html">게시판</a></li></ul></nav>
+  <a class="pill" href="/process.html">간병인 등록하기 &nbsp;&rarr;</a>
+  <a class="pill kakao" href="http://pf.kakao.com/_xatFiX" target="_blank" rel="noopener noreferrer" aria-label="카카오톡 상담 (새 창)"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.8 1.8 5.3 4.6 6.7l-1 3.6c-.1.4.3.7.6.5l4.3-2.8c.5.1 1 .1 1.5.1 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg><span class="kakao-txt">카카오톡 상담</span></a>
+</div></header>
+
+
+<main class="wrap forms">
+  <h1>임마누엘 간병케어 양식 받기</h1>
+  <p class="lead">출력해서 쓰실 양식입니다.<br>눌러서 받아 주세요.</p>
+  <div class="btns">
+    <a class="btn" href="/forms/간병인_중개계약서.pdf" download>간병인 중개계약서 받기</a>
+    <a class="btn" href="/forms/간병근무일지.pdf" download>간병근무일지 받기</a>
+  </div>
+  <p class="help">출력이 어려우시면 병원 팩스나 이메일로 받으실 수 있습니다. 카카오톡 채널로 말씀해 주세요.</p>
+</main>
+
+<footer class="ft"><div class="wrap ft-in">
+  <img src="/img/logo-full.png" alt="임마누엘 간병케어">
+  <div>
+    <p><b>임마누엘 간병케어</b> | 대표자 : 김미자 | 고객센터 : 010-9763-3217 | 팩스 : (02) 6008-3217<br>
+       사업자등록번호 : 327-97-01957 | 이메일 : immanuelcare@naver.com<br>
+       주소 : 서울특별시 구로구 개봉로 39-2 201호 (우 08348)</p>
+    <p class="cp">Copyright © 임마누엘 간병케어 All rights reserved.</p>
+  </div>
+  <ul class="links"><li><a href="#">이용약관</a></li><li><a href="#">개인정보처리방침</a></li></ul>
+</div></footer>
+
+<div class="mbar"><ul>
+  <li><a href="tel:01097633217"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>전화상담</a></li>
+  <li><a href="http://pf.kakao.com/_xatFiX" target="_blank" rel="noopener"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12c0 4-4 7-9 7-1 0-2-.1-2.9-.4L4 20l1.3-3.2A6.6 6.6 0 0 1 3 12c0-4 4-7 9-7s9 3 9 7Z"/></svg>카톡상담</a></li>
+  <li><a href="/process.html"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3h8l3 3v15H5V6l3-3Z"/><path d="M9 12h6M9 16h4"/></svg>진행과정</a></li>
+</ul></div>
+
+
+<script>
+var b=document.getElementById('mbtn'),n=document.getElementById('nav');
+if(b){b.addEventListener('click',function(){var o=n.classList.toggle('open');
+  b.setAttribute('aria-expanded',o?'true':'false');});}
+</script>
+
+</body>
+</html>
